@@ -6,7 +6,7 @@
         Track statuses, utilize visual classifications, assign priorities, 
         and benefit from customizable stages and tags for a tailored certificate management experience.
     """,
-    "version": "17.0.1.0",
+    "version": "17.0.1.1",
     "category": "Inventory",
     "license": "LGPL-3",
     "images": ["static/description/eqp_product_certificates.gif"],
