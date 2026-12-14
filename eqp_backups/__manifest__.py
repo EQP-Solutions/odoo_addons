@@ -11,10 +11,10 @@
         automated maintenance of the specified quantity of the most recent backups. With EQP Automatic Backup,
         users enjoy a streamlined and user-friendly solution for securing their Odoo data.
     """,
-    "version": "20.0.2.1",
+    "version": "20.0.2.2",
     "category": "Tools",
     "license": "LGPL-3",
-    "images": ["static/description/eqp_backup.gif"],
+    "images": ["static/description/eqp_backups.gif"],
     "author": "EQP Solutions",
     "website": "https://www.eqpsolutions.com/",
     "contributors": [
