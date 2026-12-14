@@ -16,7 +16,7 @@ General Public License, Version 3 (LGPL v3).
 [GNU Lesser General Public License, Version 3](http://www.gnu.org/licenses/lgpl-3.0-standalone.html)
 
 ## Documentation
-- EQP Product Certificate Official Documentation: [Document Page](https://eqpsolutions.com/blog/odoo-modules-1/product-certificates-1)
+- EQP Product Certificate Official Documentation: [Document Page](https://eqpsolutions.com/docs/odoo-modules/product-certificates)
 
 ## Contacts
 - Website: [Form Link](https://eqpsolutions.com/contactus)

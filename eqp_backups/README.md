@@ -50,7 +50,7 @@ General Public License, Version 3 (LGPL v3).
 ## Documentation
 
 - EQP EQP Automatic Backup Official
-  Documentation: [Document Page](https://eqpsolutions.com/blog/odoo-modules-1/automatic-backups-7)
+  Documentation: [Document Page](https://eqpsolutions.com/docs/odoo-modules/automatic-backups)
 
 ## Contacts
 

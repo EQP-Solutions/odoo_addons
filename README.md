@@ -43,7 +43,7 @@ records, enabling you to set up various schedules, notification preferences, and
 
 
 ## Documentation
-- Official Documentation: [Documentation Page](https://eqpsolutions.com/blog/odoo-modules-1)
+- Official Documentation: [Documentation Page](https://eqpsolutions.com/docs/odoo-modules)
 
 ## Contacts
 - Website: [Form Link](https://eqpsolutions.com/contactus)
